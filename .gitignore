@@ -1,0 +1,128 @@
+# =============================================================================
+# Virtual Environment
+# =============================================================================
+.venv/
+venv/
+env/
+ENV/
+
+# =============================================================================
+# Environment & Secrets
+# =============================================================================
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+*.pyc
+
+# =============================================================================
+# Data & Vector Store (auto-generated, large files)
+# =============================================================================
+data/raw/
+data/clean/
+# Allow the built vector index and graph to be committed for deployment
+# data/chroma_db/  <-- intentionally NOT ignored so Render can use it
+*.parquet
+*.csv
+# Allow JSON files in data/processed for deployment
+!data/processed/*.json
+!config/*.json
+!**/package.json
+!**/tsconfig*.json
+!**/.oxlintrc.json
+# Allow the knowledge graph pickle
+!data/*.gpickle
+!data/*.pkl
+
+# =============================================================================
+# Jupyter Notebooks
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb
+
+# =============================================================================
+# Logs & Temp Files
+# =============================================================================
+logs/
+*.log
+*.tmp
+*.bak
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =============================================================================
+# Node / Frontend
+# =============================================================================
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+.output/
+
+# =============================================================================
+# IDE & OS
+# =============================================================================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# =============================================================================
+# Testing & Coverage
+# =============================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.lcov
+
+# =============================================================================
+# Misc Scratch & Temp Files
+# =============================================================================
+implementation_plan.md
+implementation_plan_1
+list_models.py
+test_gemini.py
+temp_error.txt
+analyze_chunks.py
+setup_db.py
+ingest.py
+temp_query.py
+test_error.py
+test_groq.py
